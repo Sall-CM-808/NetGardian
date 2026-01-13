@@ -1,0 +1,95 @@
+[
+  {
+    "id": "TELNET_OPEN",
+    "description": "Telnet service exposed (insecure cleartext protocol)",
+    "severity": 9,
+    "type": "port",
+    "criteria": {
+      "port": 23
+    }
+  },
+  {
+    "id": "SMB_OPEN",
+    "description": "SMB service exposed (potential vulnerability)",
+    "severity": 7,
+    "type": "port",
+    "criteria": {
+      "port": 445
+    }
+  },
+  {
+    "id": "RDP_OPEN",
+    "description": "RDP service exposed to network",
+    "severity": 6,
+    "type": "port",
+    "criteria": {
+      "port": 3389
+    }
+  },
+  {
+    "id": "FTP_OPEN",
+    "description": "FTP service exposed (cleartext protocol)",
+    "severity": 5,
+    "type": "port",
+    "criteria": {
+      "port": 21
+    }
+  },
+  {
+    "id": "MYSQL_OPEN",
+    "description": "MySQL database exposed to network",
+    "severity": 7,
+    "type": "port",
+    "criteria": {
+      "port": 3306
+    }
+  },
+  {
+    "id": "TOO_MANY_PORTS",
+    "description": "Unusually high number of open ports",
+    "severity": 6,
+    "type": "port_count",
+    "criteria": {
+      "threshold": 10
+    }
+  },
+  {
+    "id": "WINDOWS_SMB",
+    "description": "Windows system with SMB exposed",
+    "severity": 8,
+    "type": "os_port",
+    "criteria": {
+      "os": "Windows",
+      "port": 445
+    }
+  },
+  {
+    "id": "ROUTER_TELNET",
+    "description": "Network device with Telnet enabled",
+    "severity": 9,
+    "type": "os_port",
+    "criteria": {
+      "os": "Router",
+      "port": 23
+    }
+  },
+  {
+    "id": "CISCO_TELNET",
+    "description": "Cisco device with Telnet enabled",
+    "severity": 9,
+    "type": "vendor_port",
+    "criteria": {
+      "vendor": "Cisco",
+      "port": 23
+    }
+  },
+  {
+    "id": "NETBIOS_OPEN",
+    "description": "NetBIOS services exposed",
+    "severity": 6,
+    "type": "port",
+    "criteria": {
+      "port": 139
+    }
+  }
+]

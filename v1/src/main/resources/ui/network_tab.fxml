@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox spacing="10.0" xmlns="http://javafx.com/javafx/8" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.aurora.security.ui.NetworkController">
+    <padding>
+        <Insets top="10.0" right="10.0" bottom="10.0" left="10.0" />
+    </padding>
+    <Label text="Scanner Réseau" style="-fx-font-size: 16px; -fx-font-weight: bold;" />
+    <HBox spacing="8.0">
+        <Button fx:id="btnScan" text="Scan Automatique" onAction="#onScanNetwork" />
+        <Button fx:id="btnStop" text="Stop" onAction="#onStopScan" disable="true" />
+        <Button fx:id="btnScanPorts" text="Scanner Ports" onAction="#onScanPorts" />
+        <Button fx:id="btnRefreshOui" text="Actualiser OUI" onAction="#onRefreshOui" />
+    </HBox>
+    <ProgressBar fx:id="progressBar" prefWidth="400" />
+    <Label fx:id="lblStatus" text="Prêt." />
+    <SplitPane VBox.vgrow="ALWAYS">
+        <VBox spacing="6.0">
+            <Label text="Hôtes actifs" />
+            <TableView fx:id="tableHosts" VBox.vgrow="ALWAYS">
+                <columns>
+                    <TableColumn fx:id="colIp" text="IP" prefWidth="100" />
+                    <TableColumn fx:id="colHostname" text="Hostname" prefWidth="150" />
+                    <TableColumn fx:id="colVendor" text="Vendor" prefWidth="100" />
+                    <TableColumn fx:id="colOs" text="OS" prefWidth="100" />
+                    <TableColumn fx:id="colRisk" text="Risk" prefWidth="50" />
+                </columns>
+            </TableView>
+        </VBox>
+        <VBox spacing="6.0">
+            <Label text="Détails" />
+            <TextArea fx:id="txtDetails" wrapText="true" VBox.vgrow="ALWAYS" />
+        </VBox>
+    </SplitPane>
+</VBox>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Tab?>
+<?import javafx.scene.control.TabPane?>
+<?import javafx.scene.layout.AnchorPane?>
+
+<TabPane xmlns="http://javafx.com/javafx/8"
+         xmlns:fx="http://javafx.com/fxml/1">
+
+    <Tab text="Scanner Réseau" closable="false">
+        <AnchorPane fx:id="networkRoot">
+            <fx:include source="network_tab.fxml"/>
+        </AnchorPane>
+    </Tab>
+
+    <Tab text="Antivirus" closable="false">
+        <AnchorPane fx:id="antivirusRoot">
+            <fx:include source="antivirus_tab.fxml"/>
+        </AnchorPane>
+    </Tab>
+
+</TabPane>

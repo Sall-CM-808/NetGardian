@@ -1,0 +1,108 @@
+{
+  "00:1A:11": "Google",
+  "00:1A:79": "Apple",
+  "00:50:56": "VMware",
+  "00:25:90": "Cisco",
+  "00:1B:44": "SanDisk",
+  "00:18:4D": "Netgear",
+  "00:15:5D": "Microsoft",
+  "00:12:17": "Cisco-Linksys",
+  "00:60:52": "Realtek",
+  "00:E0:4C": "Realtek",
+  "00:0C:6E": "ASUSTek",
+  "00:15:E9": "D-Link",
+  "AC:F1:DF": "D-Link",
+  "28:C6:8E": "Netgear",
+  "C4:04:15": "Netgear",
+  "F8:73:94": "Netgear",
+  "00:11:32": "Synology",
+  "00:14:5E": "IBM",
+  "00:1A:A0": "Dell",
+  "00:25:64": "Dell",
+  "00:C0:4F": "Dell",
+  "00:0D:93": "Apple",
+  "00:24:36": "Apple",
+  "00:25:BC": "Apple",
+  "00:26:4A": "Apple",
+  "00:30:65": "Apple",
+  "00:90:FB": "Portwell",
+  "00:23:AE": "Dell",
+  
+  "3C:5A:B4": "Google",
+  "3C:28:6D": "Google",
+  
+  "BC:54:36": "Apple",
+  "40:30:04": "Apple",
+  "28:F0:76": "Apple",
+  "D8:BB:2C": "Apple",
+  "F0:18:98": "Apple",
+  
+  "5C:F9:38": "Samsung",
+  "60:6B:BD": "Samsung",
+  "D0:C1:B1": "Samsung",
+  "1C:99:4C": "Samsung",
+  "2C:5B:B8": "Samsung",
+  
+  "B8:27:EB": "Raspberry Pi",
+  "DC:A6:32": "Raspberry Pi",
+  
+  "F0:9F:C2": "Huawei",
+  "E0:5F:45": "Huawei",
+  "C8:7B:5B": "Huawei",
+  
+  "64:16:66": "Xiaomi",
+  "70:11:24": "Xiaomi",
+  "64:CC:2E": "Xiaomi",
+  
+  "7C:2E:BD": "OnePlus",
+  "BC:25:E0": "OnePlus",
+  
+  "F4:F5:E8": "Cisco",
+  
+  "18:E8:29": "Ubiquiti",
+  "24:A4:3C": "Ubiquiti",
+  
+  "F4:F5:D8": "TP-Link",
+  "50:D4:F7": "TP-Link",
+  "A4:2B:B0": "TP-Link",
+  
+  "F4:4D:30": "HP Inc",
+  "B0:5A:DA": "HP Inc",
+  "3C:D9:2B": "HP Inc",
+  
+  "AC:16:2D": "Hewlett Packard Enterprise",
+  "6C:3B:6B": "Hewlett Packard Enterprise",
+  
+  "C8:2A:14": "Lenovo",
+  "F8:A2:D6": "Lenovo",
+  "00:09:6B": "Lenovo",
+  
+  "9C:DA:3E": "Intel",
+  "D4:3D:7E": "Intel",
+  "F8:E4:3B": "Intel",
+  
+  "D8:96:95": "Broadcom",
+  "AC:CF:85": "Broadcom",
+  
+  "64:BC:0C": "Qualcomm",
+  
+  "8C:85:90": "Apple",
+  "A4:5E:60": "Apple",
+  "28:CF:E9": "Apple",
+  "70:3E:AC": "Apple",
+  "DC:86:D8": "Apple",
+  "30:07:4D": "Apple",
+  
+  "2C:BE:08": "Google",
+  "9C:93:4E": "Google",
+  
+  "98:FA:9B": "Xiaomi",
+  "10:C6:1F": "OnePlus",
+  "1C:9D:C2": "Huawei",
+  "60:38:E0": "OPPO",
+  "34:80:B3": "vivo",
+  "3C:2E:FF": "Motorola",
+  "14:AB:C5": "Nokia",
+  
+  "88:6B:0F": "Zebra Technologies"
+}
